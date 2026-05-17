@@ -1,0 +1,15 @@
+# Reddit Auction Monitor - Python Dependencies
+# Install with: pip install -r requirements.txt
+
+# Reddit API wrapper
+praw==7.7.1
+
+# Anthropic Claude API
+anthropic==0.39.0
+
+# Environment variable management
+python-dotenv==1.0.0
+
+# Email sending (standard library, but listing for reference)
+# smtplib (built-in)
+# email (built-in)
